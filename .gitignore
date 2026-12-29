@@ -1,0 +1,7 @@
+# Local-only files
+.DS_Store
+.idea/
+/LOCAL-PREVIEW.txt
+/LOCAL-WORKSPACE.md
+/design-work/
+/generated_images/
